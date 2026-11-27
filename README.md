@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0090-subsets-ii) |
+| [0200-number-of-islands](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0200-number-of-islands) |
 | [0485-max-consecutive-ones](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0503-next-greater-element-ii) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0036-valid-sudoku) |
+| [0200-number-of-islands](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0200-number-of-islands) |
 ## Minimax
 |  |
 | ------- |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0200-number-of-islands) |
 | [0543-diameter-of-binary-tree](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -196,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0200-number-of-islands) |
 ## Binary Tree
 |  |
 | ------- |
@@ -210,4 +214,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0543-diameter-of-binary-tree) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/prithvirajsingh-create/LEETGRIND/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
